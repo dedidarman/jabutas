@@ -1,0 +1,8 @@
+{
+  "name": "Jabutas — Tas Ulos Handmade & Wastra Nusantara",
+  "description": "Brand tas lokal Indonesia by Sabina Collection yang memadukan kain tenun Ulos tradisional dengan desain modern, dilengkapi katalog lengkap dan pembayaran langsung QRIS serta Transfer Bank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
